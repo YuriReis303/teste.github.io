@@ -1,0 +1,50 @@
+/* CSS separado do HTML */
+:root{
+  --bg:#eef3f7;
+  --card:#fff;
+  --muted:#6b7280;
+  --primary:#1a73e8;
+  --text:#202124;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:Roboto, Arial, sans-serif; background:var(--bg); color:var(--text);
+  overflow: hidden;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+.wrap{
+  max-width:966px; height:400px; margin:90px auto; position: relative; left: 7px; background:var(--card);
+  border-radius:26px; display:flex; gap:40px;
+  align-items:center; /* alinhado mantendo suas medidas */
+}
+.icone {width: 65px; height: auto; position: relative; left: 235px; top: -360px;}
+.gap{margin-bottom: 6px;}
+.left{flex:1.2}
+.logo{width:46px; height:46px; margin-bottom:14px}
+.title{position: relative; left: 40px; top: -31px; font-size:35px; margin:0 0 12px; font-weight:400; white-space: nowrap;}
+.desc{color: black;position: relative; left: 40px; top: -27px; color:var(--muted); line-height:1.5; font-size:16px; max-width:520px;}
+.right{flex:0.9; display:flex; flex-direction:column; align-items:flex-end}
+.form{width:425px; display:flex; flex-direction:column; align-items:stretch; position: relative; left:-38px; top: 35px;} 
+input[type="text"]{
+  height:44px; border:1px solid #d1d5db; border-radius:4px; padding:10px 12px; font-size:15px;
+  outline:none; background:white;
+}
+.help-link{font-size:14px; color:var(--primary); text-decoration:none; margin-top:8px;}
+.small{font-size:14px; color:var(--muted); margin-top:18px; position: relative; top: 45px;}
+.controls{display:flex; align-items:center; gap:14px; margin-top:30px; position: relative; left: 252px; top: 40px;}
+.link-action{color:var(--primary); text-decoration:none; font-weight:500}
+.btn{
+  background:var(--primary); color:white; padding:10px 18px; border-radius:999px; border:none; font-weight:500; cursor:pointer;
+  height:40px;
+}
+.card-footer{display:flex; justify-content:space-between; align-items:center; margin-top:40px; width:100%}
+.lang{color:var(--muted); font-size:13px; position: relative; left: -510px; top: 120px; }
+.footer-links{display:flex; gap:18px}
+.footer-links a{color:var(--muted); font-size:14px; text-decoration:none}
+.page-foot{max-width:1100px; margin:-60px auto; display:flex; justify-content:space-between; color:var(--muted); font-size:13px; position: relative; left: -80px;}
+@media (max-width:920px){
+  .wrap{flex-direction:column; padding:28px}
+  .right{align-items:flex-start}
+  .form{width:100%}
+}
